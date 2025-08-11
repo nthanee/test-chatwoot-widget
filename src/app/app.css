@@ -1,0 +1,11 @@
+/* src/app/app.component.css */
+
+h1 {
+  color: #ff0000;
+  font-weight: 700;
+}
+
+p {
+  font-size: 1.2em;
+  color: #333;
+}
